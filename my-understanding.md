@@ -1,3 +1,10 @@
+## Submission Links
+
+**Loom Video (must be set to public — anyone with the link):**
+[paste your Loom video URL here]
+https://www.loom.com/share/22585644569a4318a341c29effdbe9f1
+---
+
 **1. What does each HTTP method in your API mean — GET, POST, PUT or PATCH, and DELETE? Why do we use different methods instead of just using POST for everything?**
 
 *Your answer:*
