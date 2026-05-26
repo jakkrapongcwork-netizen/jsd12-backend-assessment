@@ -1,0 +1,35 @@
+### ALL Products
+GET http://localhost:3003/products
+
+###
+
+### GET single product by ID
+GET http://localhost:3003/products/1
+
+###
+
+### POST create new product
+POST http://localhost:3003/products
+Content-Type: application/json
+
+{
+  "name": "Product D",
+  "price": "25.00",
+  "quantity": "5"
+}
+
+###
+
+### PUT update existing product
+PUT http://localhost:3003/products/1
+Content-Type: application/json
+
+{
+  "price": "30.00",
+  "quantity": "10"
+}
+
+###
+
+### DELETE product
+DELETE http://localhost:3003/products/4
